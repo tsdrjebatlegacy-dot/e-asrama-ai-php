@@ -1,0 +1,10 @@
+body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 1.5rem; padding: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+.btn { display: inline-block; background: #1e3a8a; color: #fff; font-weight: 800; text-transform: uppercase;
+       letter-spacing: .05em; font-size: .8rem; padding: 1rem 1.5rem; border-radius: 1rem; cursor: pointer; border: 0; }
+.btn:hover { background: #172554; }
+.btn-green { background: #059669; } .btn-green:hover { background: #047857; }
+.btn-outline { background: #fff; color: #1e3a8a; border: 2px solid #1e3a8a; } .btn-outline:hover { background: #eff6ff; }
+.input { width: 100%; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1rem; font-weight: 700; outline: none; }
+.input:focus { box-shadow: 0 0 0 2px #3b82f6; }
+.label { display: block; font-size: .7rem; font-weight: 900; color: #64748b; text-transform: uppercase; letter-spacing: .1em; margin-bottom: .5rem; }
